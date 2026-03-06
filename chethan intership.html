@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FutureStack</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#0f0f1a;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+backdrop-filter:blur(12px);
+background:rgba(255,255,255,0.05);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+}
+
+.logo{
+font-size:22px;
+font-weight:700;
+color:#7c8cff;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+/* MOBILE MENU */
+
+.menu-btn{
+display:none;
+font-size:24px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+position:relative;
+}
+
+.hero h1{
+font-size:3.5rem;
+background:linear-gradient(90deg,#7c8cff,#00f5ff);
+-webkit-background-clip:text;
+color:transparent;
+margin-bottom:15px;
+}
+
+.hero p{
+opacity:0.8;
+margin-bottom:30px;
+max-width:500px;
+}
+
+.btn{
+padding:14px 35px;
+border-radius:40px;
+background:linear-gradient(90deg,#7c8cff,#00f5ff);
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+animation:floatBtn 3s ease-in-out infinite;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+@keyframes floatBtn{
+
+0%{transform:translateY(0)}
+50%{transform:translateY(-6px)}
+100%{transform:translateY(0)}
+
+}
+
+/* FLOATING SHAPES */
+
+.shape{
+position:absolute;
+border-radius:50%;
+filter:blur(120px);
+opacity:0.5;
+animation:float 6s infinite alternate;
+}
+
+.shape1{
+width:300px;
+height:300px;
+background:#7c8cff;
+top:10%;
+left:10%;
+}
+
+.shape2{
+width:250px;
+height:250px;
+background:#00f5ff;
+bottom:10%;
+right:10%;
+}
+
+@keyframes float{
+
+from{transform:translateY(0)}
+to{transform:translateY(-40px)}
+
+}
+
+/* FEATURES */
+
+.features{
+padding:120px 8%;
+text-align:center;
+}
+
+.features h2{
+font-size:2.2rem;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+padding:35px;
+border-radius:16px;
+transition:0.3s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#7c8cff;
+}
+
+.card i{
+font-size:35px;
+margin-bottom:15px;
+color:#00f5ff;
+}
+
+/* CTA */
+
+.cta{
+padding:100px 20px;
+text-align:center;
+background:linear-gradient(120deg,#7c8cff,#00f5ff);
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+background:#050510;
+text-align:center;
+padding:20px;
+font-size:14px;
+opacity:0.8;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav ul{
+display:none;
+flex-direction:column;
+position:absolute;
+top:70px;
+right:20px;
+background:#111;
+padding:20px;
+border-radius:10px;
+}
+
+.menu-btn{
+display:block;
+}
+
+.hero h1{
+font-size:2.4rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">FutureStack</div>
+
+<ul id="navMenu">
+
+<li><a href="#">Home</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Features</a></li>
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn" id="menuBtn">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+
+<h1 data-aos="fade-up">Build The Future of Digital Products</h1>
+
+<p data-aos="fade-up">Create powerful modern web experiences for startups and creators.</p>
+
+<a href="#" class="btn" data-aos="zoom-in">Get Started</a>
+
+</section>
+
+<section class="features">
+
+<h2 data-aos="fade-up">Powerful Features</h2>
+
+<div class="grid">
+
+<div class="card" data-aos="fade-up">
+
+<i class="fas fa-rocket"></i>
+
+<h3>Blazing Fast</h3>
+
+<p>Optimized performance for high speed applications.</p>
+
+</div>
+
+<div class="card" data-aos="fade-up">
+
+<i class="fas fa-mobile"></i>
+
+<h3>Responsive</h3>
+
+<p>Perfect experience across desktop and mobile devices.</p>
+
+</div>
+
+<div class="card" data-aos="fade-up">
+
+<i class="fas fa-cloud"></i>
+
+<h3>Cloud Powered</h3>
+
+<p>Scalable infrastructure for growing startups.</p>
+
+</div>
+
+<div class="card" data-aos="fade-up">
+
+<i class="fas fa-lock"></i>
+
+<h3>Secure</h3>
+
+<p>Advanced security features for safe digital systems.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Start Building Something Amazing</h2>
+
+<a href="#" class="btn">Apply Now</a>
+
+</section>
+
+<footer>
+
+<p>© 2025 FutureStack. All rights reserved.</p>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+duration:1200
+});
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+menuBtn.addEventListener("click", () => {
+
+if(navMenu.style.display === "flex"){
+navMenu.style.display = "none";
+}else{
+navMenu.style.display = "flex";
+}
+
+});
+
+</script>
+
+</body>
+</html>
